@@ -1,0 +1,45 @@
+# Java
+*.class
+*.log
+*.war
+*.ear
+*.jar
+*.nar
+
+# Maven
+.pom.xml.swp
+*.pom.swp
+.mvn/
+!mvnw
+!mvnw.cmd
+!mvn-wrapper.jar
+!mvn-wrapper.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Build
+/target/
+/build/
+
+# Docker
+.docker/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!env.example
+
+# Local development
+node_modules/
